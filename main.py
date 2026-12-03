@@ -72,3 +72,4 @@ def get_sales():
         return {"status": "success", "data": sales}
     except Exception as e:
         return {"status": "error", "message": str(e)}
+        print(e)
