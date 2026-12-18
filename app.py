@@ -152,5 +152,5 @@ st.markdown('<div class="section-title">🗃️ Sales Dataset</div>', unsafe_all
 with st.expander("View Raw Sales Data"):
     st.dataframe(df, use_container_width=True, hide_index=True)
 
-st.markdown("---")
+st.markdown("---ا")
 st.markdown('<div style="text-align:center; color:#64748b; padding:15px; font-size:13px;">PredictiStock AI • Inventory Intelligence Dashboard<br>Powered by Python • Streamlit • MySQL • Scikit-Learn</div>', unsafe_allow_html=True)
